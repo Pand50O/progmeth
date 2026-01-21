@@ -6,8 +6,8 @@ public class CardCounter {
     private int count;
 
     public CardCounter(UnitCard card, int count) {
-        setCard(card);
-        setCount(count);
+        this.setCard(card);
+        this.setCount(count);
     }
 
     public int getCount() {
@@ -19,7 +19,7 @@ public class CardCounter {
     public void setCount(int count) {
         this.count = Math.max(count, 0);
     }
-    private void setCard(UnitCard card){
+    public void setCard(UnitCard card){
         this.card = card;
     }
 

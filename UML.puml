@@ -2,6 +2,7 @@
 class logic.UnitDeck {
 - ArrayList<CardCounter> cardsInDeck
 - String deckName
++ <<Create>> UnitDeck(String)
 + void addCard(UnitCard,int)
 + void removeCard(UnitCard,int)
 + int cardCount()
@@ -25,6 +26,7 @@ class logic.UnitCard {
 - int power
 - int health
 - String flavorText
++ <<Create>> UnitCard(String,int,int,int,String)
 + void setName(String)
 + void setBloodCost(int)
 + void setPower(int)
@@ -53,10 +55,11 @@ class logic.CardUtil {
 class logic.CardCounter {
 - UnitCard card
 - int count
++ <<Create>> CardCounter(UnitCard,int)
 + int getCount()
 + UnitCard getCard()
 + void setCount(int)
-- void setCard(UnitCard)
++ void setCard(UnitCard)
 + String toString()
 }
 

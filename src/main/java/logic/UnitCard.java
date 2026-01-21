@@ -8,11 +8,11 @@ public class UnitCard {
     private String flavorText;
 
     public UnitCard(String name, int bloodCost, int power, int health, String flavorText) {
-        setName(name);
-        setBloodCost(bloodCost);
-        setPower(power);
-        setHealth(health);
-        setFlavorText(flavorText);
+        this.setName(name);
+        this.setBloodCost(bloodCost);
+        this.setPower(power);
+        this.setHealth(health);
+        this.setFlavorText(flavorText);
     }
 
     public void setName(String name) {

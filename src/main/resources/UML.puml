@@ -1,0 +1,67 @@
+@startuml
+class logic.UnitDeck {
+- ArrayList<CardCounter> cardsInDeck
+- String deckName
++ <<Create>> UnitDeck(String)
++ void addCard(UnitCard,int)
++ void removeCard(UnitCard,int)
++ int cardCount()
++ String getDeckName()
++ ArrayList<CardCounter> getCardsInDeck()
++ void setCardsInDesk(ArrayList<CardCounter>)
++ void setDeckName(String)
++ boolean existsInDeck(UnitCard)
++ int getIndex(UnitCard)
++ boolean equals(UnitDeck)
+}
+
+
+class game.DeckManager {
++ {static} void main(String[])
+}
+
+class logic.UnitCard {
+- String name
+- int bloodCost
+- int power
+- int health
+- String flavorText
++ <<Create>> UnitCard(String,int,int,int,String)
++ void setName(String)
++ void setBloodCost(int)
++ void setPower(int)
++ void setHealth(int)
++ void setFlavorText(String)
++ String getName()
++ int getBloodCost()
++ int getPower()
++ int getHealth()
++ String getFlavorText()
++ boolean equals(UnitCard)
++ String toString()
+}
+
+
+class logic.CardUtil {
++ {static} boolean isExistsInList(UnitCard,ArrayList<UnitCard>)
++ {static} boolean isExistsInList(UnitDeck,ArrayList<UnitDeck>)
++ {static} boolean cardExistsInDeckList(ArrayList<UnitDeck>,UnitCard)
++ {static} ArrayList<UnitCard> getCardsFromFile(String)
++ {static} void printCardList(ArrayList<UnitCard>,boolean)
++ {static} void printDeck(UnitDeck)
++ {static} void printDeckList(ArrayList<UnitDeck>)
+}
+
+class logic.CardCounter {
+- UnitCard card
+- int count
++ <<Create>> CardCounter(UnitCard,int)
++ int getCount()
++ UnitCard getCard()
++ void setCount(int)
++ void setCard(UnitCard)
++ String toString()
+}
+
+
+@enduml

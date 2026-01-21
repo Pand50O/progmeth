@@ -8,8 +8,8 @@ public class UnitDeck {
     private String deckName;
 
     public UnitDeck(String deckName) {
-        setCardsInDesk(new ArrayList<>());
-        setDeckName(deckName);
+        this.setCardsInDesk(new ArrayList<>());
+        this.setDeckName(deckName);
     }
 
     public void addCard(UnitCard newCard, int count) {
